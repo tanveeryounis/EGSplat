@@ -198,7 +198,6 @@ export default function Home() {
             <sup>b</sup> University of Chinese Academy of Sciences, Beijing
             100049, China
           </p>
-          <p className="corresponding">* Corresponding author: zl.cheng@siat.ac.cn</p>
         </div>
 
         <ResourceLinks />
