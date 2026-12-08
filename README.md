@@ -10,20 +10,6 @@ Tanveer Younis and Zhanglin Cheng
 
 EGSplat addresses geometric instability in sparse-view Gaussian Splatting. It estimates primitive-level multiview support using scaffold-consistent observations, angular parallax, and baseline-to-depth normalization. This evidence regulates geometric refinement, topology adaptation, and opacity refinement to limit unsupported geometry while preserving flexibility in well-observed regions.
 
-
-This repository contains the academic project website, including synchronized RGB and depth video comparisons, frontend source code, and website tests. The reconstruction implementation is not included in this repository.
-
-## Website development
-
-Requires Node.js 22.13.0 or newer.
-
-```sh
-npm ci
-npm run dev
-```
-
-Run `npm test` for the production build and rendered HTML smoke test, or `npm run lint` for linting.
-
 ## Citation
 
 ```bibtex
@@ -35,8 +21,6 @@ Run `npm test` for the production build and rendered HTML smoke test, or `npm ru
 }
 ```
 
-## Source material and acknowledgments
+## Acknowledgments
 
-- Paper content and figures are extracted from `resources/paper_v2.pdf`.
-- The comparison interaction and synchronization behavior are adapted from the MIT-licensed `video-compare` package; its source and license are retained in `vendor/video-compare/`.
-- Paper-specific RGB and depth result videos are stored in `public/videos/` and used by the synchronized comparison panels.
+The synchronized video comparisons are adapted from the MIT-licensed `video-compare` package. Its license is retained in `vendor/video-compare/`.
