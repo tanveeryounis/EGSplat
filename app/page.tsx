@@ -146,10 +146,13 @@ function PaperFigure({
 function ResourceLinks() {
   return (
     <nav className="resource-links" aria-label="Paper resources">
-      <a href="https://arxiv.org/pdf/2612.05541">
+      <span
+        aria-disabled="true"
+        title="The paper PDF is not publicly available yet"
+      >
         <span className="resource-kicker">PDF</span>
         Paper
-      </a>
+      </span>
       <span aria-disabled="true" title="Code will be released soon">
         <span className="resource-kicker">URL</span>
         <span className="resource-label">

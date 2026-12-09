@@ -33,11 +33,6 @@ test("server-renders the academic project page", async () => {
     /EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting/,
   );
   assert.match(html, /Tanveer Younis/);
-  assert.match(
-    html,
-    /<a\b[^>]*\bhref="https:\/\/arxiv\.org\/pdf\/2612\.05541"[^>]*><span class="resource-kicker">PDF<\/span>\s*Paper\s*<\/a>/,
-  );
-  assert.doesNotMatch(html, /The paper PDF is not publicly available yet/);
   assert.match(html, /Method Overview/);
   assert.match(html, /Qualitative Comparisons/);
   assert.match(html, /Pause comparison videos/);
